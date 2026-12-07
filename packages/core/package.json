@@ -15,14 +15,14 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/zod-openapi": "1.6.4",
     "@hostmark/contract": "workspace:*",
     "@hostmark/db": "workspace:*",
     "@hostmark/pages": "workspace:*",
     "@hostmark/telemetry": "workspace:*",
     "@opentelemetry/api": "1.10.0",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.16",
+    "hono": "4.13.23",
     "uuid": "14.0.3",
     "zod": "4.6.7"
   },
