@@ -34,7 +34,7 @@
     "@hostmark/pages": "workspace:*",
     "@hostmark/storage-s3": "workspace:*",
     "@hostmark/telemetry": "workspace:*",
-    "@types/aws-lambda": "8.10.164",
+    "@types/aws-lambda": "8.10.165",
     "esbuild": "0.28.2",
     "tsx": "4.23.15",
     "yaml": "2.9.1"
