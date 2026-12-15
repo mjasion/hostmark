@@ -20,10 +20,10 @@
     "@jsquash/png": "3.1.1",
     "@jsquash/resize": "2.1.1",
     "@jsquash/webp": "1.5.0",
-    "@vercel/functions": "3.10.6",
-    "@vercel/queue": "0.11.0",
-    "hono": "4.13.16",
-    "postgres": "4.0.0",
+    "@vercel/functions": "3.13.0",
+    "@vercel/queue": "0.11.1",
+    "hono": "4.13.26",
+    "postgres": "4.3.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
@@ -39,6 +39,6 @@
     "aws4fetch": "1.0.20",
     "esbuild": "0.28.2",
     "path-to-regexp": "6.3.0",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   }
 }
