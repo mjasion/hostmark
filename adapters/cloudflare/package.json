@@ -35,7 +35,7 @@
     "@hostmark/telemetry": "workspace:*",
     "esbuild": "0.28.2",
     "miniflare": "4.20260730.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "wrangler": "4.157.0"
   }
 }

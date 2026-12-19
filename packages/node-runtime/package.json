@@ -37,13 +37,13 @@
     "@hostmark/telemetry": "workspace:*",
     "@jsquash/jpeg": "1.6.0",
     "aws4fetch": "1.0.20",
-    "bullmq": "6.6.0",
-    "croner": "11.0.0",
+    "bullmq": "6.6.1",
+    "croner": "11.0.1",
     "esbuild": "0.28.2",
     "hono": "4.13.16",
     "ioredis": "6.0.0",
     "postgres": "4.0.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "zod": "4.6.7"
   }
 }
