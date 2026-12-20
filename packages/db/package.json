@@ -22,8 +22,8 @@
   },
   "devDependencies": {
     "drizzle-kit": "0.31.11",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "@hostmark/contract": "workspace:*",
-    "@neondatabase/serverless": "1.2.0"
+    "@neondatabase/serverless": "1.2.1"
   }
 }
