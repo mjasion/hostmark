@@ -15,7 +15,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/zod-openapi": "1.6.4",
     "@hostmark/contract": "workspace:*",
     "@hostmark/db": "workspace:*",
     "@hostmark/pages": "workspace:*",
