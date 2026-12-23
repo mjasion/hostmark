@@ -373,8 +373,8 @@ importers:
         version: 1.5.0
     devDependencies:
       '@hono/node-server':
-        specifier: 2.1.6
-        version: 2.1.6(hono@4.13.16)
+        specifier: 2.1.7
+        version: 2.1.7(hono@4.13.16)
       '@hostmark/auth':
         specifier: workspace:*
         version: link:../../packages/auth
@@ -630,8 +630,8 @@ importers:
   packages/contract:
     dependencies:
       '@hono/zod-openapi':
-        specifier: 1.6.3
-        version: 1.6.3(hono@4.13.16)(zod@4.6.7)
+        specifier: 1.6.4
+        version: 1.6.4(hono@4.13.16)(zod@4.6.7)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -639,8 +639,8 @@ importers:
   packages/core:
     dependencies:
       '@hono/zod-openapi':
-        specifier: 1.6.3
-        version: 1.6.3(hono@4.13.16)(zod@4.6.7)
+        specifier: 1.6.4
+        version: 1.6.4(hono@4.13.16)(zod@4.6.7)
       '@hostmark/contract':
         specifier: workspace:*
         version: link:../contract
@@ -712,8 +712,8 @@ importers:
   packages/node-runtime:
     devDependencies:
       '@hono/node-server':
-        specifier: 2.1.6
-        version: 2.1.6(hono@4.13.16)
+        specifier: 2.1.7
+        version: 2.1.7(hono@4.13.16)
       '@hostmark/auth':
         specifier: workspace:*
         version: link:../auth
@@ -1562,14 +1562,14 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  '@hono/node-server@2.1.6':
-    resolution: {integrity: sha512-p/KH9MnfNcsm3sR6x4lNgm5j+QN4Et8srKredl9DZfXiyZ1UQ3aQ2YVpFLbqktYN5JI+DB+VZFKM2PqE5hLKjQ==}
+  '@hono/node-server@2.1.7':
+    resolution: {integrity: sha512-Wr0E6S+v2Bw9FkpGNP5BQ5QbJvclUa06UVehd65WFZe6XeJwbrKQQ5wPDevc0IC+QyzbO7v3Llh5uo45IZcSnA==}
     engines: {node: '>=20'}
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
-  '@hono/zod-openapi@1.6.3':
-    resolution: {integrity: sha512-VYR82Y60plu8g3pN60OUXMVKpmxh3R04Qs++3DY9vtwZ9/sA/BRY0PcRIR+Z37/3itWtM7pYwT9bKiH9JhqV6Q==}
+  '@hono/zod-openapi@1.6.4':
+    resolution: {integrity: sha512-lovYu5WjAAKLZA+wuTfEqQUpdLJK5TSlBQoQmNscoUd+Z0W1jf9cBBtS839oA/KXhLrUKQ/DN+70U5t20slzmw==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       hono: '>=4.10.0'
@@ -4238,11 +4238,11 @@ snapshots:
       protobufjs: 7.6.6
       yargs: 17.7.3
 
-  '@hono/node-server@2.1.6(hono@4.13.16)':
+  '@hono/node-server@2.1.7(hono@4.13.16)':
     dependencies:
       hono: 4.13.16
 
-  '@hono/zod-openapi@1.6.3(hono@4.13.16)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.4(hono@4.13.16)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
       '@hono/zod-validator': 0.9.1(hono@4.13.16)(zod@4.6.7)
